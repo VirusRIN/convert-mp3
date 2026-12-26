@@ -1,0 +1,13 @@
+This app includes:
+
+@ffmpeg/core 0.13.0 (FFmpeg compiled to WebAssembly, with LAME, x264 and other libraries)
+  License: GPL-2.0-or-later, https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+  Source:  https://github.com/ffmpegwasm/ffmpeg.wasm and https://ffmpeg.org
+
+client-zip 2.6.0 (makes the zip file)
+  License: MIT, Copyright (c) David Junger
+  Source:  https://github.com/Touffy/client-zip
+
+@ffmpeg/ffmpeg 0.13.0 (JavaScript wrapper)
+  License: MIT, Copyright (c) Jerome Wu
+  Source:  https://github.com/ffmpegwasm/ffmpeg.wasm
